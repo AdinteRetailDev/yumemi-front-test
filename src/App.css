@@ -1,0 +1,15 @@
+.container {
+  padding: 2rem;
+}
+
+.prefecture-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.prefecture-item {
+  display: flex;
+  align-items: center;
+}
